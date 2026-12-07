@@ -263,7 +263,7 @@ const defaultUsers = [
         name: "KlasscastGame Yönetim",
         email: "ssrgame.net@gmail.com",
         passwordHash: fallbackSha256("kcg_salt_2026:Sero346880"),
-        phone: "05XX XXX XX XX",
+        phone: "05542091662",
         online: true,
         onlineOrder: 0,
         status: "approved"
