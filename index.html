@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KLASSCASTGAME | Knight Online & Metin2 Yayıncı Ağı</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="top-header">
+        <div class="header-container">
+            <div class="top-left-socials">
+                <a id="headerSocialTiktok" href="https://tiktok.com/@klasscast" target="_blank" class="social-pill tiktok" title="Klasscast TikTok">
+                    <i class="fa-brands fa-tiktok"></i> <span>klasscast</span>
+                </a>
+                <a id="headerSocialYoutube" href="https://youtube.com/@klasscast" target="_blank" class="social-pill youtube" title="Klasscast YouTube">
+                    <i class="fa-brands fa-youtube"></i> <span>klasscast</span>
+                </a>
+                <a id="headerSocialFacebook" href="https://facebook.com/klasscast" target="_blank" class="social-pill facebook" title="Klasscast Facebook">
+                    <i class="fa-brands fa-facebook-f"></i> <span>klasscast</span>
+                </a>
+                <a id="headerSocialInstagram" href="https://instagram.com/klasscast" target="_blank" class="social-pill instagram" title="Klasscast Instagram">
+                    <i class="fa-brands fa-instagram"></i> <span>klasscast</span>
+                </a>
+            </div>
+
+            <div class="brand-logo" onclick="switchView('home')">
+                <i class="fa-solid fa-crown"></i> KLASSCAST<span>GAME</span>
+            </div>
+
+            <div class="header-right-stack">
+                <div class="header-wp-group" id="headerWpQuickArea">
+                    <button type="button" onclick="openDualWhatsapp(null)" class="wp-img-badge-btn" title="İLETİŞİME GEÇ">
+                        <span class="wp-img-icon-wrap"><i class="fa-brands fa-whatsapp"></i></span>
+                        <span class="wp-img-label">İLETİŞİME GEÇ</span>
+                    </button>
+                    <button type="button" onclick="openCommunityJoinWhatsapp()" class="wp-img-badge-btn wp-join-btn" title="TOPLULUĞA KATIL">
+                        <span class="wp-img-icon-wrap"><i class="fa-brands fa-whatsapp"></i></span>
+                        <span class="wp-img-label">TOPLULUĞA KATIL</span>
+                    </button>
+                </div>
+                <div class="top-right-auth" id="authHeaderArea">
+                    <button type="button" class="btn-outline-gold" onclick="openAuthModal('login')">
+                        <i class="fa-solid fa-right-to-bracket"></i> Giriş
+                    </button>
+                    <button type="button" class="gold-btn" onclick="openAuthModal('register')">
+                        <i class="fa-solid fa-user-plus"></i> Kayıt Ol
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main id="homeView" class="main-wrapper">
+        <section class="slogan-banner">
+            <div class="badge-pill">KNIGHT ONLINE & METİN2 YAYINCI HİZMET AĞI</div>
+            <div class="banner-brand-display">KLASSCAST <span>GAME</span></div>
+            <h1>Knight Online ve Metin2 Yayıncı Topluluğu:<br><span>Dünyanın En Büyük Yayıncı & Reklam Ağı</span></h1>
+            <p>Reklam, tanıtım ve içerik videolarıyla sosyal medyanın gücü bu platformda senin hizmetinde. Yayıncılar buradan kayıt olup giriş yapabilir, topluluğa katılabilir ve bizimle iletişime geçebilir!</p>
+
+        </section>
+
+        <section id="customShowcaseSection" class="streamer-spotlight-card hidden" aria-label="Yayıncı Vitrin Görseli">
+            <img id="customShowcaseImage" src="" alt="KLASSCASTGAME Yayıncı Görseli" class="custom-showcase-img">
+        </section>
+
+        <section class="live-stats-strip" id="liveStatsStrip"></section>
+
+        <section class="hero-visual-card">
+            <svg viewBox="0 0 1200 280" xmlns="http://www.w3.org/2000/svg" class="hero-svg">
+                <defs>
+                    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#eab308"/>
+                        <stop offset="50%" stop-color="#fef08a"/>
+                        <stop offset="100%" stop-color="#facc15"/>
+                    </linearGradient>
+                    <linearGradient id="purplePinkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#9333ea"/>
+                        <stop offset="100%" stop-color="#ec4899"/>
+                    </linearGradient>
+                </defs>
+
+                <g transform="translate(85, 25)">
+                    <rect x="0" y="0" width="320" height="225" rx="16" fill="rgba(16, 11, 24, 0.9)" stroke="rgba(250, 204, 21, 0.55)" stroke-width="1.8"/>
+                    <circle cx="160" cy="82" r="44" fill="rgba(147, 51, 234, 0.25)" stroke="#facc15" stroke-width="2.2"/>
+                    <path d="M140 62 L180 102 M180 62 L140 102" stroke="url(#goldGrad)" stroke-width="4" stroke-linecap="round"/>
+                    <circle cx="160" cy="82" r="9" fill="#ec4899"/>
+                    <text x="160" y="152" fill="#fef08a" font-family="Cinzel, serif" font-weight="900" font-size="20" text-anchor="middle" letter-spacing="2">KNIGHT ONLINE</text>
+                    <text x="160" y="176" fill="#f472b6" font-family="Inter, sans-serif" font-weight="700" font-size="12" text-anchor="middle" letter-spacing="1.5">KNIGHT PVP & KNIGHT MOBİL</text>
+                    <rect x="85" y="190" width="150" height="22" rx="11" fill="url(#purplePinkGrad)"/>
+                    <circle cx="105" cy="201" r="4" fill="#fef08a"/>
+                    <text x="166" y="205" fill="#fff" font-family="Inter, sans-serif" font-weight="800" font-size="10" text-anchor="middle">CANLI YAYIN & TANITIM</text>
+                </g>
+
+                <g transform="translate(455, 14)">
+                    <polygon points="145,4 280,62 280,188 145,246 10,188 10,62" fill="rgba(16, 11, 24, 0.95)" stroke="url(#goldGrad)" stroke-width="2.8"/>
+                    <circle cx="145" cy="94" r="40" fill="rgba(236, 72, 153, 0.2)" stroke="#ec4899" stroke-width="2.2"/>
+                    <path d="M122 96 C122 78, 168 78, 168 96" fill="none" stroke="#fef08a" stroke-width="4" stroke-linecap="round"/>
+                    <rect x="117" y="90" width="10" height="22" rx="4" fill="#facc15"/>
+                    <rect x="163" y="90" width="10" height="22" rx="4" fill="#facc15"/>
+                    <rect x="139" y="86" width="12" height="24" rx="6" fill="#ec4899"/>
+                    <text x="145" y="160" fill="url(#goldGrad)" font-family="Cinzel, serif" font-weight="900" font-size="22" text-anchor="middle" letter-spacing="2">KLASSCAST</text>
+                    <text x="145" y="182" fill="#f8fafc" font-family="Inter, sans-serif" font-weight="600" font-size="11" text-anchor="middle">RESMİ YAYINCI TOPLULUĞU</text>
+                    <text x="145" y="204" fill="#f472b6" font-family="Inter, sans-serif" font-weight="800" font-size="10" text-anchor="middle">GÜVENİLİR İŞ ORTAKLIĞININ TAM ADRESİ</text>
+                </g>
+
+                <g transform="translate(795, 25)">
+                    <rect x="0" y="0" width="320" height="225" rx="16" fill="rgba(16, 11, 24, 0.9)" stroke="rgba(236, 72, 153, 0.55)" stroke-width="1.8"/>
+                    <circle cx="160" cy="82" r="44" fill="rgba(250, 204, 21, 0.16)" stroke="#ec4899" stroke-width="2.2"/>
+                    <polygon points="160,50 184,79 174,112 146,112 136,79" fill="none" stroke="url(#goldGrad)" stroke-width="3.5"/>
+                    <line x1="160" y1="50" x2="160" y2="112" stroke="#ec4899" stroke-width="2.2"/>
+                    <text x="160" y="152" fill="#fef08a" font-family="Cinzel, serif" font-weight="900" font-size="20" text-anchor="middle" letter-spacing="2">METİN 2</text>
+                    <text x="160" y="176" fill="#facc15" font-family="Inter, sans-serif" font-weight="700" font-size="12" text-anchor="middle" letter-spacing="1.5">METİN 2 PVP & METİN 2 MOBİL</text>
+                    <rect x="85" y="190" width="150" height="22" rx="11" fill="url(#purplePinkGrad)"/>
+                    <circle cx="105" cy="201" r="4" fill="#fef08a"/>
+                    <text x="160" y="204" fill="#fff" font-family="Inter, sans-serif" font-weight="800" font-size="9" text-anchor="middle">LONCA &amp; SERVER TANITIM</text>
+                </g>
+            </svg>
+        </section>
+
+        <section class="filter-bar">
+            <div class="filter-title">
+                <i class="fa-solid fa-fire"></i> YAYINCILAR
+            </div>
+            <div class="filter-buttons">
+                <button class="filter-btn active" onclick="filterStreamers('ALL', this)">TÜMÜ</button>
+                <button class="filter-btn" onclick="filterStreamers('KNIGHT MOBİL', this)">KNIGHT MOBİL</button>
+                <button class="filter-btn" onclick="filterStreamers('KNIGHT PVP', this)">KNIGHT PVP</button>
+                <button class="filter-btn" onclick="filterStreamers('METİN 2 MOBİL', this)">METİN 2 MOBİL</button>
+                <button class="filter-btn" onclick="filterStreamers('METİN 2 PVP', this)">METİN 2 PVP</button>
+            </div>
+        </section>
+
+        <section id="streamersGrid" class="streamers-grid"></section>
+    </main>
+
+    <!-- YAYINCI PROFİL DETAYI -->
+    <section id="streamerDetailView" class="main-wrapper hidden">
+        <button class="back-btn" onclick="switchView('home')">
+            <i class="fa-solid fa-arrow-left"></i> Geri Dön
+        </button>
+        <div id="streamerProfileContent"></div>
+    </section>
+
+    <!-- YAYINCI HESAP PANELİ -->
+    <section id="streamerDashboardView" class="main-wrapper hidden">
+        <button class="back-btn" onclick="switchView('home')">
+            <i class="fa-solid fa-arrow-left"></i> Ana Sayfa
+        </button>
+
+        <div class="upload-box-card">
+            <h3><i class="fa-brands fa-whatsapp"></i> YAYINCI İLETİŞİM &amp; DESTEK WP HATLARI</h3>
+            <p style="color:var(--text-muted); font-size:13px; margin-bottom:12px;">
+                Yayın, içerik ve topluluk desteğine doğrudan WhatsApp iletişim hatlarımız üzerinden ulaşabilirsiniz.
+            </p>
+            <div style="display:flex; gap:10px; flex-wrap:wrap;">
+                <button type="button" onclick="openDualWhatsapp(currentUser || null)" class="wp-img-badge-btn">
+                    <span class="wp-img-icon-wrap"><i class="fa-brands fa-whatsapp"></i></span>
+                    <span class="wp-img-label">İLETİŞİME GEÇ</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="dashboard-header-card">
+            <div>
+                <h2 id="dashStreamerName">Yayıncı Profili</h2>
+                <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:6px;">
+                    <span id="dashGameBadge" class="game-tag"></span>
+                </div>
+            </div>
+            <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+                <button class="purple-btn" id="dashOnlineToggleBtn" onclick="toggleSelfOnlineStatus()">
+                    <i class="fa-solid fa-circle"></i> Yayın Durumu
+                </button>
+                <span class="status-badge status-approved"><i class="fa-solid fa-check"></i> Onaylı Hesap</span>
+            </div>
+        </div>
+
+        <!-- 4 SOSYAL MEDYA HESAP ENTEGRASYONU -->
+        <div class="upload-box-card">
+            <h3><i class="fa-solid fa-share-nodes"></i> SOSYAL MEDYA HESAPLARI (4 ALAN)</h3>
+            <p style="color:var(--text-muted); font-size:13px; margin-bottom:14px;">
+                4 sosyal medya hesabının linkini entegre et. Yayın açtığında ONLINE görünürsün ve profilinde bağlı platforma göre <strong>TİKTOK'DA CANLI İZLE</strong> veya <strong>YOUTUBE'DA CANLI İZLE</strong> butonu çıkar.
+            </p>
+            <form id="streamerStreamLinkForm" onsubmit="handleSaveStreamLink(event)" class="intro-editor-form">
+                <div class="form-row-2">
+                    <div class="form-group">
+                        <label><i class="fa-brands fa-tiktok"></i> TikTok Hesap Linki</label>
+                        <input type="url" id="dashSocialTiktok" placeholder="https://tiktok.com/@kullanici">
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fa-brands fa-youtube"></i> YouTube Hesap Linki</label>
+                        <input type="url" id="dashSocialYoutube" placeholder="https://youtube.com/@kullanici">
+                    </div>
+                </div>
+                <div class="form-row-2">
+                    <div class="form-group">
+                        <label><i class="fa-brands fa-instagram"></i> Instagram Hesap Linki</label>
+                        <input type="url" id="dashSocialInstagram" placeholder="https://instagram.com/kullanici">
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fa-brands fa-facebook"></i> Facebook Hesap Linki</label>
+                        <input type="url" id="dashSocialFacebook" placeholder="https://facebook.com/kullanici">
+                    </div>
+                </div>
+                <button type="submit" class="gold-btn">
+                    <i class="fa-solid fa-floppy-disk"></i> HESAPLARI KAYDET & ENTEGRE ET
+                </button>
+            </form>
+        </div>
+
+        <!-- TANITIM YAZILARI DÜZENLEME KUTUSU -->
+        <div class="upload-box-card" id="streamerIntroBox">
+            <h3><i class="fa-solid fa-feather-pointed"></i> TANITIM YAZILARI</h3>
+            <form id="streamerIntroForm" onsubmit="handleSaveStreamerIntro(event)" class="intro-editor-form">
+                <div class="form-group">
+                    <label>Kısa Tanıtım Yazısı</label>
+                    <input type="text" id="dashBioInput" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Detaylı Tanıtım Yazısı</label>
+                    <textarea id="dashLongIntroInput" rows="4"></textarea>
+                </div>
+
+                <button type="submit" class="gold-btn">
+                    <i class="fa-solid fa-floppy-disk"></i> KAYDET
+                </button>
+            </form>
+        </div>
+
+        <div class="upload-box-card">
+            <h3><i class="fa-solid fa-cloud-arrow-up"></i> İÇERİK YÜKLE</h3>
+            <form id="videoUploadForm" onsubmit="handleVideoUpload(event)" class="simple-upload-form">
+                <label for="vidFileInput" class="file-drop-zone" id="fileDropLabel">
+                    <i class="fa-solid fa-photo-film"></i>
+                    <span id="fileSelectText">Klasör Seç veya Mobil Galeriden Resim / Video Seç</span>
+                    <input type="file" id="vidFileInput" accept="video/*,image/*" onchange="onFileSelected(this)" required>
+                </label>
+
+                <input type="text" id="vidTitle" placeholder="Video Başlığı Yazın..." required>
+
+                <button type="submit" class="gold-btn upload-submit-btn">
+                    <i class="fa-solid fa-upload"></i> YÜKLE
+                </button>
+            </form>
+        </div>
+
+        <div class="my-videos-section">
+            <h3><i class="fa-solid fa-play"></i> İÇERİK VİDEOLARINI İZLE</h3>
+            <div id="myVideosGrid" class="youtube-square-grid"></div>
+        </div>
+    </section>
+
+    <!-- YÖNETİCİ PANELİ -->
+    <section id="adminPanelView" class="main-wrapper hidden">
+        <button class="back-btn" onclick="switchView('home')">
+            <i class="fa-solid fa-arrow-left"></i> Ana Sayfa
+        </button>
+
+        <div class="admin-banner" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
+            <h2><i class="fa-solid fa-user-shield"></i> YÖNETİCİ PANELİ</h2>
+            <button type="button" class="btn-outline-gold" onclick="fullFactoryResetSiteData(); applyAdminSocialsToHeader(); populateAdminSocialsForm(); renderCustomShowcase(); renderHeaderAuth(); renderLiveStatsStrip(); renderStreamers(); renderAdminPanel(); showToast('Site tamamen sıfırlandı.');">
+                <i class="fa-solid fa-rotate-left"></i> SİTEYİ SIFIRLA
+            </button>
+        </div>
+
+        <div class="upload-box-card">
+            <h3><i class="fa-solid fa-image"></i> ANA SAYFA YAYINCI RESMİ EKLE</h3>
+            <p style="color:var(--text-muted); font-size:13px; margin-bottom:14px;">
+                Kendi seçtiğin resmi doğrudan cihazından yükle veya görsel bağlantısı (URL) gir. Eklediğin resim ana sayfadaki başlığın altında görünür.
+            </p>
+            <form id="adminShowcaseForm" onsubmit="handleSaveShowcaseImage(event)" class="intro-editor-form">
+                <div class="form-row-2">
+                    <div class="form-group">
+                        <label>Cihazdan Resim Seç</label>
+                        <label for="adminShowcaseFile" class="file-drop-zone">
+                            <i class="fa-solid fa-upload"></i>
+                            <span id="adminShowcaseFileLabel">Resim Dosyası Seç (JPG, PNG, WEBP)</span>
+                            <input type="file" id="adminShowcaseFile" accept="image/*" onchange="onShowcaseFileSelected(this)">
+                        </label>
+                    </div>
+                    <div class="form-group">
+                        <label>veya Resim Bağlantısı (URL)</label>
+                        <input type="url" id="adminShowcaseUrl" placeholder="https://.../yayinci-resmi.jpg">
+                    </div>
+                </div>
+                <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:center;">
+                    <button type="submit" class="gold-btn">
+                        <i class="fa-solid fa-floppy-disk"></i> RESMİ KAYDET &amp; GÖSTER
+                    </button>
+                    <button type="button" class="btn-outline-gold" onclick="clearShowcaseImage()">
+                        <i class="fa-solid fa-trash"></i> RESMİ KALDIR
+                    </button>
+                </div>
+            </form>
+            <div id="adminShowcasePreviewBox" class="admin-showcase-preview hidden">
+                <span style="display:block; font-size:12px; color:var(--yellow-light); margin-bottom:8px; font-weight:700;">Mevcut Resim Önizleme:</span>
+                <img id="adminShowcasePreviewImg" src="" alt="Yönetici Vitrin Önizleme">
+            </div>
+        </div>
+
+        <div class="upload-box-card">
+            <h3><i class="fa-brands fa-whatsapp"></i> WHATSAPP HAT AYARLARI &amp; VERİ YEDEKLEME</h3>
+            <p style="color:var(--text-muted); font-size:13px; margin-bottom:14px;">
+                İletişim ve topluluk WhatsApp numaralarını buradan güncelleyebilir, tüm verileri JSON olarak yedekleyip geri yükleyebilirsiniz.
+            </p>
+            <form id="adminWpConfigForm" onsubmit="handleSaveWpConfig(event)" class="intro-editor-form">
+                <div class="form-row-2">
+                    <div class="form-group">
+                        <label>1. WhatsApp Hattı (Ülke Kodu + Numara)</label>
+                        <input type="text" id="adminWpLine1" placeholder="905542091662" required>
+                    </div>
+                    <div class="form-group">
+                        <label>2. WhatsApp Hattı (Ülke Kodu + Numara)</label>
+                        <input type="text" id="adminWpLine2" placeholder="905434693560" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>İsteğe Bağlı Sunucu API Adresi (Boş bırakılırsa Tarayıcı + IndexedDB Kalıcı Modu çalışır)</label>
+                    <input type="url" id="adminApiEndpoint" placeholder="https://api.siteniz.com">
+                </div>
+                <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:center;">
+                    <button type="submit" class="gold-btn">
+                        <i class="fa-solid fa-floppy-disk"></i> HAT &amp; SİSTEM AYARLARINI KAYDET
+                    </button>
+                    <button type="button" class="purple-btn" onclick="exportSiteBackupJson()">
+                        <i class="fa-solid fa-download"></i> YEDEK İNDİR (JSON)
+                    </button>
+                    <label for="adminImportBackupFile" class="btn-outline-gold" style="cursor:pointer; margin:0;">
+                        <i class="fa-solid fa-upload"></i> YEDEK YÜKLE (JSON)
+                        <input type="file" id="adminImportBackupFile" accept=".json,application/json" style="display:none;" onchange="importSiteBackupJson(this)">
+                    </label>
+                </div>
+            </form>
+        </div>
+
+        <div class="upload-box-card">
+            <h3><i class="fa-brands fa-whatsapp"></i> WP İLETİŞİM &amp; BAŞVURU KONTROL HATTI</h3>
+            <p style="color:var(--text-muted); font-size:13px; margin-bottom:14px;">
+                Topluluğa katılmak isteyenleri ve üye başvurularını kontrol edebilir, doğrudan WhatsApp hattına bağlanabilirsiniz.
+            </p>
+            <div style="display:flex; gap:12px; flex-wrap:wrap; align-items:center;">
+                <button type="button" onclick="openDualWhatsapp(null)" class="wp-img-badge-btn">
+                    <span class="wp-img-icon-wrap"><i class="fa-brands fa-whatsapp"></i></span>
+                    <span class="wp-img-label">İLETİŞİME GEÇ</span>
+                </button>
+                <button type="button" onclick="openCommunityJoinWhatsapp()" class="wp-img-badge-btn wp-join-btn">
+                    <span class="wp-img-icon-wrap"><i class="fa-brands fa-whatsapp"></i></span>
+                    <span class="wp-img-label">TOPLULUĞA KATIL</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="upload-box-card">
+            <h3><i class="fa-solid fa-share-nodes"></i> YÖNETİM SOSYAL MEDYA HESAPLARINI ENTEGRE ET</h3>
+            <p style="color:var(--text-muted); font-size:13px; margin-bottom:14px;">
+                Yönetici olarak kendi resmi TikTok, YouTube, Facebook ve Instagram hesap linklerinizi girin; kaydettiğinizde üst menüdeki sosyal medya butonlarına anında entegre olur.
+            </p>
+            <form id="adminSocialsForm" onsubmit="handleSaveAdminSocials(event)" class="intro-editor-form">
+                <div class="form-row-2">
+                    <div class="form-group">
+                        <label><i class="fa-brands fa-tiktok"></i> TikTok Linki</label>
+                        <input type="url" id="adminSocialTiktok" placeholder="https://tiktok.com/@klasscast">
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fa-brands fa-youtube"></i> YouTube Linki</label>
+                        <input type="url" id="adminSocialYoutube" placeholder="https://youtube.com/@klasscast">
+                    </div>
+                </div>
+                <div class="form-row-2">
+                    <div class="form-group">
+                        <label><i class="fa-brands fa-facebook"></i> Facebook Linki</label>
+                        <input type="url" id="adminSocialFacebook" placeholder="https://facebook.com/klasscast">
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fa-brands fa-instagram"></i> Instagram Linki</label>
+                        <input type="url" id="adminSocialInstagram" placeholder="https://instagram.com/klasscast">
+                    </div>
+                </div>
+                <button type="submit" class="gold-btn">
+                    <i class="fa-solid fa-floppy-disk"></i> SOSYAL MEDYA HESAPLARINI ENTEGRE ET
+                </button>
+            </form>
+        </div>
+
+        <div class="upload-box-card">
+            <h3><i class="fa-solid fa-user-plus"></i> TOPLULUĞA BİREYSEL ÜYE / YAYINCI KAYDET</h3>
+            <p style="color:var(--text-muted); font-size:13px; margin-bottom:14px;">
+                İstediğiniz yayıncıyı veya üyeyi onay beklemeden doğrudan topluluğa bireysel olarak kaydedin.
+            </p>
+            <form id="adminDirectAddForm" onsubmit="handleAdminDirectRegister(event)" class="intro-editor-form">
+                <div class="form-row-2">
+                    <div class="form-group">
+                        <label>Yayıncı / Üye Adı *</label>
+                        <input type="text" id="adminAddName" placeholder="Örn: KralPK" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Profil Teması *</label>
+                        <select id="adminAddGender" required>
+                            <option value="BAY">BAY (Kırmızı &amp; Mor)</option>
+                            <option value="BAYAN">BAYAN (Pembe &amp; Mor)</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-row-2">
+                    <div class="form-group">
+                        <label>Oyun Kategorisi *</label>
+                        <select id="adminAddGame" required>
+                            <option value="TÜMÜ">TÜMÜ</option>
+                            <option value="KNIGHT MOBİL">KNIGHT MOBİL</option>
+                            <option value="KNIGHT PVP">KNIGHT PVP</option>
+                            <option value="METİN 2 MOBİL">METİN 2 MOBİL</option>
+                            <option value="METİN 2 PVP">METİN 2 PVP</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Telefon *</label>
+                        <input type="text" id="adminAddPhone" placeholder="05XX XXX XX XX" required>
+                    </div>
+                </div>
+                <div class="form-row-2">
+                    <div class="form-group">
+                        <label>E-Posta *</label>
+                        <input type="email" id="adminAddEmail" placeholder="uyelik@klasscastgame.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Yayın Durumu *</label>
+                        <select id="adminAddOnline" required>
+                            <option value="online">ONLINE</option>
+                            <option value="offline">OFFLINE</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-row-2">
+                    <div class="form-group">
+                        <label>Takipçi</label>
+                        <input type="text" id="adminAddFollowers" placeholder="Örn: 35.000">
+                    </div>
+                    <div class="form-group">
+                        <label>Ortalama İzleyici</label>
+                        <input type="text" id="adminAddViewers" placeholder="Örn: 250 Anlık">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Kısa Tanıtım</label>
+                    <input type="text" id="adminAddBio" placeholder="Topluluk üyesi kısa tanıtımı...">
+                </div>
+                <div class="form-row-2">
+                    <div class="form-group">
+                        <label>TikTok / Yayın Linki</label>
+                        <input type="url" id="adminAddTiktok" placeholder="https://tiktok.com/@...">
+                    </div>
+                    <div class="form-group">
+                        <label>YouTube Linki</label>
+                        <input type="url" id="adminAddYoutube" placeholder="https://youtube.com/@...">
+                    </div>
+                </div>
+                <div class="form-row-2">
+                    <div class="form-group">
+                        <label>Instagram Linki</label>
+                        <input type="url" id="adminAddInstagram" placeholder="https://instagram.com/...">
+                    </div>
+                    <div class="form-group">
+                        <label>Facebook Linki</label>
+                        <input type="url" id="adminAddFacebook" placeholder="https://facebook.com/...">
+                    </div>
+                </div>
+                <button type="submit" class="gold-btn">
+                    <i class="fa-solid fa-check-double"></i> TOPLULUĞA DOĞRUDAN KAYDET
+                </button>
+            </form>
+        </div>
+
+        <div class="admin-stats-grid" id="adminStatsGrid"></div>
+
+        <div id="adminUsersList" class="admin-list-grid"></div>
+    </section>
+
+    <!-- YAYINCI DÜZENLEME MODALI -->
+    <div id="editStreamerModal" class="modal-overlay hidden">
+        <div class="modal-card">
+            <button class="modal-close" onclick="closeModal('editStreamerModal')"><i class="fa-solid fa-xmark"></i></button>
+            <h3 style="color:var(--yellow-light); margin-bottom:16px;">
+                <i class="fa-solid fa-pen-to-square"></i> ÜYE DÜZENLE
+            </h3>
+            <form id="editStreamerForm" onsubmit="handleSaveStreamerEdit(event)">
+                <input type="hidden" id="editUserId">
+
+                <div class="form-row-2">
+                    <div class="form-group">
+                        <label>Ad *</label>
+                        <input type="text" id="editName" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Profil Teması *</label>
+                        <select id="editGender" required>
+                            <option value="BAY">Kırmızı & Mor</option>
+                            <option value="BAYAN">Pembe & Mor</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row-2">
+                    <div class="form-group">
+                        <label>E-Posta *</label>
+                        <input type="email" id="editEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Telefon *</label>
+                        <input type="text" id="editPhone" required>
+                    </div>
+                </div>
+
+                <div class="form-row-2">
+                    <div class="form-group">
+                        <label>Yayın Durumu *</label>
+                        <select id="editOnline" required>
+                            <option value="online">ONLINE</option>
+                            <option value="offline">OFFLINE</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Oyun Kategorisi *</label>
+                        <select id="editGame" required>
+                            <option value="TÜMÜ">TÜMÜ</option>
+                            <option value="KNIGHT MOBİL">KNIGHT MOBİL</option>
+                            <option value="KNIGHT PVP">KNIGHT PVP</option>
+                            <option value="METİN 2 MOBİL">METİN 2 MOBİL</option>
+                            <option value="METİN 2 PVP">METİN 2 PVP</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Canlı Yayın Linki</label>
+                    <input type="url" id="editLiveUrl" placeholder="https://...">
+                </div>
+
+                <div class="form-row-2">
+                    <div class="form-group">
+                        <label>Takipçi</label>
+                        <input type="text" id="editFollowers">
+                    </div>
+                    <div class="form-group">
+                        <label>Ortalama İzleyici</label>
+                        <input type="text" id="editAvgViewers">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Kısa Tanıtım</label>
+                    <input type="text" id="editBio">
+                </div>
+
+                <div class="form-group">
+                    <label>Detaylı Tanıtım</label>
+                    <textarea id="editLongIntro" rows="3"></textarea>
+                </div>
+
+                <div class="social-integration-box">
+                    <div class="box-title"><i class="fa-solid fa-share-nodes"></i> SOSYAL MEDYA</div>
+                    <div class="form-row-2">
+                        <div class="form-group">
+                            <label>YouTube</label>
+                            <input type="text" id="editYoutube">
+                        </div>
+                        <div class="form-group">
+                            <label>TikTok</label>
+                            <input type="text" id="editTiktok">
+                        </div>
+                    </div>
+                    <div class="form-row-2">
+                        <div class="form-group">
+                            <label>Instagram</label>
+                            <input type="text" id="editInstagram">
+                        </div>
+                        <div class="form-group">
+                            <label>Facebook</label>
+                            <input type="text" id="editFacebook">
+                        </div>
+                    </div>
+                </div>
+
+                <button type="submit" class="gold-btn full-btn">
+                    <i class="fa-solid fa-floppy-disk"></i> KAYDET
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- GİRİŞ / KAYIT OL MODALI -->
+    <div id="authModal" class="modal-overlay hidden">
+        <div class="modal-card">
+            <button class="modal-close" onclick="closeModal('authModal')"><i class="fa-solid fa-xmark"></i></button>
+            
+            <div class="modal-tabs">
+                <button class="modal-tab active" id="tabLoginBtn" onclick="switchAuthTab('login')">Giriş Yap</button>
+                <button class="modal-tab" id="tabRegisterBtn" onclick="switchAuthTab('register')">Kayıt Ol</button>
+            </div>
+
+            <form id="loginForm" onsubmit="handleLogin(event)" class="auth-form">
+                <div class="form-group">
+                    <label>E-Posta Adresi</label>
+                    <input type="email" id="loginEmail" placeholder="ornek@mail.com" required>
+                </div>
+                <div class="form-group">
+                    <label>Şifre</label>
+                    <input type="password" id="loginPassword" placeholder="••••••••" required>
+                </div>
+                <button type="submit" class="gold-btn full-btn">GİRİŞ YAP</button>
+            </form>
+
+            <!-- BAY / BAYAN SEÇENEĞİ SADECE KAYIT EKRANINDA -->
+            <form id="registerForm" onsubmit="handleRegister(event)" class="auth-form hidden">
+                <div class="form-row-2">
+                    <div class="form-group">
+                        <label>Hesap Türü *</label>
+                        <select id="regRole" onchange="toggleRoleFields()" required>
+                            <option value="streamer">Yayıncı</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Bay / Bayan *</label>
+                        <select id="regGender" required>
+                            <option value="BAY">BAY</option>
+                            <option value="BAYAN">BAYAN</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row-2">
+                    <div class="form-group">
+                        <label>Oyun Kategorisi *</label>
+                        <select id="regGame" required>
+                            <option value="TÜMÜ">TÜMÜ</option>
+                            <option value="KNIGHT MOBİL">KNIGHT MOBİL</option>
+                            <option value="KNIGHT PVP">KNIGHT PVP</option>
+                            <option value="METİN 2 MOBİL">METİN 2 MOBİL</option>
+                            <option value="METİN 2 PVP">METİN 2 PVP</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label id="regNameLabel">Yayıncı Adı *</label>
+                        <input type="text" id="regName" placeholder="Adınız / Nickname" required>
+                    </div>
+                </div>
+
+                <div class="form-row-2">
+                    <div class="form-group">
+                        <label>E-Posta Adresi *</label>
+                        <input type="email" id="regEmail" placeholder="mail@gmail.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Telefon Numarası *</label>
+                        <input type="tel" id="regPhone" placeholder="05XX XXX XX XX" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Şifre *</label>
+                    <input type="password" id="regPassword" placeholder="••••••" required>
+                </div>
+
+                <div id="streamerExtraFields">
+                    <div class="form-row-2">
+                        <div class="form-group">
+                            <label>Takipçi Sayısı *</label>
+                            <input type="text" id="regFollowers" placeholder="Örn: 50.000">
+                        </div>
+                        <div class="form-group">
+                            <label>Ortalama İzleyici *</label>
+                            <input type="text" id="regAvgViewers" placeholder="Örn: 400 Anlık">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Kısa Tanıtım Yazısı *</label>
+                        <input type="text" id="regBio" placeholder="Kısa tanıtım yazısı...">
+                    </div>
+                    <div class="form-group">
+                        <label>Detaylı Tanıtım Yazısı</label>
+                        <textarea id="regLongIntro" rows="3" placeholder="Profilde görünecek tanıtım yazısı..."></textarea>
+                    </div>
+                </div>
+
+                <div class="social-integration-box">
+                    <div class="box-title"><i class="fa-solid fa-share-nodes"></i> SOSYAL MEDYA HESAPLARI (En Az 1 Adet Link Zorunlu)</div>
+                    <div class="form-row-2">
+                        <div class="form-group">
+                            <label>YouTube Linki</label>
+                            <input type="url" id="regYoutube" placeholder="https://youtube.com/@...">
+                        </div>
+                        <div class="form-group">
+                            <label>TikTok Linki</label>
+                            <input type="url" id="regTiktok" placeholder="https://tiktok.com/@...">
+                        </div>
+                    </div>
+                    <div class="form-row-2">
+                        <div class="form-group">
+                            <label>Instagram Linki</label>
+                            <input type="url" id="regInstagram" placeholder="https://instagram.com/...">
+                        </div>
+                        <div class="form-group">
+                            <label>Facebook Linki</label>
+                            <input type="url" id="regFacebook" placeholder="https://facebook.com/...">
+                        </div>
+                    </div>
+                </div>
+
+                <button type="submit" class="gold-btn full-btn">KAYIT OL</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="videoPlayerModal" class="modal-overlay hidden">
+        <div class="modal-card" style="max-width: 560px; text-align:center;">
+            <button class="modal-close" onclick="closeModal('videoPlayerModal')"><i class="fa-solid fa-xmark"></i></button>
+            <h3 id="playerVideoTitle" style="color:var(--gold-light); margin-bottom:14px;"></h3>
+            <div id="playerMediaContainer" class="player-media-box"></div>
+        </div>
+    </div>
+
+    <div id="toastContainer" class="toast-container"></div>
+
+    <footer class="site-footer">
+        <p>© 2026 <strong>KLASSCASTGAME</strong></p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
