@@ -262,7 +262,7 @@ const defaultUsers = [
         gender: "BAY",
         name: "KlasscastGame Yönetim",
         email: "ssrgame.net@gmail.com",
-        passwordHash: Sero346880..("kcg_salt_2026:123456"),
+        passwordHash: Sero346880("kcg_salt_2026:123456"),
         phone: "05XX XXX XX XX",
         online: true,
         onlineOrder: 0,
